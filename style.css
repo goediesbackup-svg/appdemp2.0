@@ -1,0 +1,159 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+
+  /* ONLY CHANGE: black → teal-tinted dark base */
+  background: linear-gradient(180deg, #000000, #001a18);
+
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* HEADER (keeps your design, just better contrast) */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.demo-label {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #a7f3f0;
+  opacity: 0.9;
+}
+
+.title-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+}
+
+.rev-label {
+  color: #30D5C8; /* NEW accent */
+  font-weight: 900;
+  text-shadow: 0 0 10px rgba(48,213,200,0.5);
+}
+
+/* OVERVIEW */
+#overview.card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(48,213,200,0.25);
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   BASE CARDS (unchanged structure)
+========================= */
+
+.card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  padding: 16px;
+  border-radius: 16px;
+
+  margin-bottom: 18px;
+
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* =========================
+   BUTTONS (keep function colors, just unify feel)
+========================= */
+
+button {
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: 0.2s;
+}
+
+/* MENU BUTTONS */
+.menu-btn {
+  width: 100%;
+  padding: 16px;
+  margin: 10px 0;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  background: linear-gradient(135deg, #4c1d95, #30D5C8);
+  color: white;
+
+  border-radius: 14px;
+}
+
+/* =========================
+   KEEP YOUR FUNCTION COLORS
+========================= */
+
+/* WEATHER */
+#weatherSection button {
+  background: #0077ff;
+}
+
+/* HABITS */
+#habitsSection button {
+  background: #16a34a;
+}
+
+/* NOTES */
+#notesSection button {
+  background: #7c3aed;
+}
+
+/* CALENDAR */
+#calendarSection button {
+  background: #f97316;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 10px;
+
+  margin: 6px 0;
+
+  background: rgba(255,255,255,0.05);
+  color: white;
+
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 10px;
+}
+
+/* LISTS */
+li {
+  list-style: none;
+  margin: 6px 0;
+  padding: 8px;
+
+  background: rgba(255,255,255,0.03);
+  border-radius: 10px;
+}
+
+/* EVENTS */
+.event {
+  background: rgba(48,213,200,0.1);
+  border-left: 3px solid #30D5C8;
+  padding: 6px;
+  margin-top: 5px;
+  border-radius: 8px;
+}
+
+/* HIDDEN */
+.hidden {
+  display: none;
+}
